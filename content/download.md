@@ -8,6 +8,13 @@ toc: false
 
 {{< section >}}
 {{< editions-list >}}
+
+<article class="leading-7 pt-6">
+  {{< details title="Legacy Versions" closed="true" >}}
+  <p class="mb-4">If you have trouble using the latest release, previous releases are also available for download.</p>
+  {{< old-editions >}}
+  {{</ details >}}
+</article>
 {{</ section >}}
 
 {{< section heading="Installation" >}}
