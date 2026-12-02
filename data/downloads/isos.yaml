@@ -1,5 +1,9 @@
 ---
 version: 2026-04-18
+legacyVersions:
+  - 2025-11-29
+  - 2025-01-26
+  - 2024-10-14
 torrentLocation: https://downloads.getsol.us/torrents/
 
 editions:

@@ -1,0 +1,46 @@
+{{- $isoBaseURL := printf "https://downloads.getsol.us/isos" -}}
+{{- $versions := hugo.Data.downloads.isos.legacyVersions -}}
+
+{{- range $version := $versions -}}
+  <div class ="pb-2 pt-8">
+    <h3 class="font-semibold text-lg">{{ $version }}</h3>
+  </div>
+
+  <table class="w-full pb-4">
+    <thead>
+      <tr class="text-neutral-500 dark:text-neutral-400 border-b border-neutral-500 dark:border-neutral-400 px-4 py-2">
+        <th class="font-semibold px-4 py-2 text-start not-prose">Download</th>
+        <th class="font-semibold px-4 py-2 text-start not-prose">Verify</th>
+      </tr>
+    </thead>
+
+    {{- range hugo.Data.downloads.isos.editions -}}
+      {{- $release := printf "Solus-%s-Release-%s" .name $version -}}
+      {{- $isoURL := printf "%s/%s/%s.iso" $isoBaseURL $version $release -}}
+      {{- $checksumURL := printf "%s.sha256sum" $isoURL -}}
+      {{- $signatureURL := printf "%s.sign" $checksumURL -}}
+      <tr class="hover:bg-(--color-primary-500)/20 dark:hover:bg-(--color-primary-400)/20 duration-200 ease-in-out hover:ease-in-out transition-all">
+        <td class="px-4 py-4 text-start not-prose">
+          <a href="{{ $isoURL }}" download rel="noopener noreferrer" class="text-(--color-primary-500) hover:text-(--color-primary-400) font-semibold">{{ .name }}</a>
+          <p class="pt-2 text-xs text-neutral-500 dark:text-neutral-400 font-mono">{{ printf "%s.iso" $release }}</p>
+        </td>
+        <td class="px-4 py-4 text-start not-prose">
+          <a href="{{ $checksumURL }}" download rel="noopener noreferrer">
+            {{- partial "shortcodes/badge.html" (dict
+              "content" "sha256"
+              "border" true
+              )
+            -}}
+          </a>
+          <a href="{{ $signatureURL }}" download rel="noopener noreferrer">
+            {{- partial "shortcodes/badge.html" (dict
+              "content" "signature"
+              "border" true
+              )
+            -}}
+          </a>
+        </td>
+      </tr>
+    {{- end -}}
+  </table>
+{{- end -}}
