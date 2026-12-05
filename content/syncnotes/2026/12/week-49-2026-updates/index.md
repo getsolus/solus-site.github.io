@@ -4,12 +4,12 @@ authors:
   link: https://github.com/EbonJaeger
   name: Evan Maddock
 tags:
-- news
-- syncupdates
+- sync
+- kernel
+- plasma
 date: '2026-12-04'
 title: 'Week 49, 2026 Updates'
 url: '/:year/:month/week-49-2026-updates'
-summary: "Heya folks! It's sync day, and that means it's time for the weekly Solus roundup!"
 ---
 
 Heya folks! We're trying something new this time around. Linking forum posts to certain social media sites results in a lot of automated traffic hitting the forum, often taking it down. To mitigate this, we decided to try posting the weekly sync notes to our blog instead. A discussion thread will be automatically created on the forum after this goes live. And now, on to the good stuff.
