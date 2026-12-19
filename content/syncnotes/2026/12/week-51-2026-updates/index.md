@@ -35,11 +35,13 @@ The Dux suite of packages has been updated to 2.2.0. This release features numer
 
 With this version, Dux also uses its new fork of QuickShell. The fork brings a bunch of performance improvements over the original project.
 
-Check out the full release blog [here](https://duxlabs.dev/blog/v2-2-release).
+Check out the full release blog [here](https://duxlabs.dev/blog/v2-2-release). We also have a new Help Center page [here](https://help.getsol.us/docs/user/software/desktops/dux-desktop/) for Dux packages.
 
 ### Noctalia
 
 The new file manager from the Noctalia team, [Luciole](https://noctalia.dev/luciole), is now in the Solus repository. This is a stand-alone file manager that matches your Noctalia look-and-feel. Also now in the repository is [Umbirel](https://noctalia.dev/umbriel), a Wayland compositor and window manager from the Noctalia team. Umbriel features multiple layouts: scrolling, dwindle, master, and stacking.
+
+We also have a new Help Center page [here](https://help.getsol.us/docs/user/software/desktops/noctalia) for Noctalia packages.
 
 ### Mailspring
 
