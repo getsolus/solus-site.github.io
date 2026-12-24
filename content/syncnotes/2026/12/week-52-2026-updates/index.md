@@ -24,6 +24,14 @@ The kernels have been updated this week. A few times, actually, but who's counti
 
 Our `lsp-plugins` package has been updated to [1.2.38](https://github.com/lsp-plugins/lsp-plugins/releases/tag/1.2.38). As a part of this update, we've split the package up in accordence to other distributions like aerynOS and Arch. That way, you only have to install what you actually need. The base package now only contains the license files for the project.
 
+{{< callout type="warning" >}}
+  EasyEffects users may find that some of their effects no longer work because LSP Plugins is not installed. This may be due to a problem in `eopkg`. Run the following to work around the issue:
+  
+  ```bash
+  sudo eopkg install --reinstall lsp-plugins-lv2
+  ```
+{{</ callout >}}
+
 ### OpenCV
 
 The OpenCV package has been updated to version 5.1.0. Their [5.0 release](https://opencv.org/opencv-5/) is a major modernization of the library, bringing a new DNN engine, stronger ONNX support, hardware acceleration improvements, and much more. As a result of this update, a couple of packages have been deprecated. RetroShare no longer builds against OpenCV as of version 5, and hasn't seen a release since 2023. It is available on FlatHub as a flatpak for anyone wanting it. The `eviacam` package has also been deprecated, as it hasn't seen action upstream since the early 2020's.
@@ -202,3 +210,7 @@ Come to our forum to discuss this week's updates. The link is in the navigation 
 For the list of currently known issues, see the [dedicated thread](https://discuss.getsol.us/d/12616-known-issues-49) for it. If you begin experiencing a bug, please look for an issue on [our issue tracker](https://github.com/getsolus/packages/issues), and open a new one if one does not exist.
 
 That’s all for this week, folks! We'll be here same time, same place next week for another roundup of the news!
+
+{{< correction date="25 Dec 2026" >}}
+  A warning has been added for users of EasyEffects who update and encounter broken effects.
+{{</ correction >}}
