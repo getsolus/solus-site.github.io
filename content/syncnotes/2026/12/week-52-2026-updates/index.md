@@ -8,7 +8,7 @@ tags:
 - kernel
 - security
 date: '2026-12-23'
-title: 'Week 52 2026 Updates'
+title: 'Week 52, 2026 Updates'
 url: '/:year/:month/week-52-2026-updates'
 ---
 
